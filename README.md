@@ -1,59 +1,41 @@
-# 🌌 ReverieVPN
+<div align="center">
 
-### Your connection. Your freedom.
+<img src="screenshots/icon.png" width="96" alt="">
 
-Official releases and installers for ReverieVPN.
+# ReverieVPN
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-7657E8?style=for-the-badge&logo=github)](https://github.com/Reveries133/reverievpn-releases/releases/latest)
-![Version](https://img.shields.io/badge/VERSION-1.0.4-8B5CF6?style=for-the-badge)
-![GitHub Releases](https://img.shields.io/github/v/release/Reveries133/reverievpn-releases?style=for-the-badge&color=7657E8)
+**Уютный VPN-клиент для Windows: котики, темы и подключение в одну кнопку**
 
----
+[![Версия](https://img.shields.io/github/v/release/Reveries133/reverievpn-releases?label=версия&color=8774e1)](https://github.com/Reveries133/reverievpn-releases/releases/latest)
+![Windows](https://img.shields.io/badge/Windows-10%2F11-3390ec)
 
-## ✨ About
+### [⬇ Скачать последнюю версию](https://github.com/Reveries133/reverievpn-releases/releases/latest)
 
-**ReverieVPN** is a VPN application designed with simplicity and convenience in mind.
+<img src="screenshots/home.png" width="820" alt="Главный экран">
 
-This repository is the official source for ReverieVPN releases, installers, and updates.
+</div>
 
-## 🚀 Download
+## Что умеет
 
-### Latest Release
+- 🖥 **Два режима:** весь компьютер (TUN) или Proxy для браузера и программ
+- 🔗 **Подписки:** обновляются сами при запуске
+- ⚡ **Серверы:** проверка задержки, избранное, поиск
+- 🌍 **IP и страна** сразу после подключения
+- 🎨 **Оформление:** темы, обои с котиками и зимний режим
+- 🧩 **Протоколы:** VLESS (в том числе Reality), VMess, Trojan, Shadowsocks, Hysteria2
 
-**ReverieVPN v1.0.4**
+> ReverieVPN это клиент. Серверы в комплект не входят: нужна своя подписка или ссылка.
 
-[⬇️ Download Latest Version](https://github.com/Reveries133/reverievpn-releases/releases/latest)
+## Скриншоты
 
-Browse all available versions in the [Releases](https://github.com/Reveries133/reverievpn-releases/releases) section.
+| Серверы | Оформление |
+|:---:|:---:|
+| <img src="screenshots/servers.png" alt="Список серверов"> | <img src="screenshots/themes.png" alt="Настройки оформления"> |
 
-## 📦 Installation
+## Как начать
 
-1. Visit the [Latest Release](https://github.com/Reveries133/reverievpn-releases/releases/latest).
-2. Download the appropriate installer.
-3. Launch the installer.
-4. Follow the installation instructions.
+1. Скачайте `ReverieVPN-Setup-*.exe` из [последнего релиза](https://github.com/Reveries133/reverievpn-releases/releases/latest) и установите.
+2. Откройте **«Подписки»** и вставьте свою ссылку.
+3. Выберите сервер и нажмите большую кнопку.
 
-## 🔄 Updates
-
-New releases, improvements, and bug fixes are published regularly.
-
-Check the [Releases](https://github.com/Reveries133/reverievpn-releases/releases) page to stay up to date.
-
-## 📋 Version History
-
-| Version | Status |
-|:---|:---|
-| v1.0.4 | Latest |
-| Previous versions | Available in Releases |
-
-## 🔗 Quick Links
-
-- [Download ReverieVPN](https://github.com/Reveries133/reverievpn-releases/releases/latest)
-- [All Releases](https://github.com/Reveries133/reverievpn-releases/releases)
-- [Source Repository](https://github.com/Reveries133/reverievpn-releases)
-
----
-
-**ReverieVPN** 🌌
-
-*Made with passion by [Reveries133](https://github.com/Reveries133).*
+Приложение запрашивает права администратора: они нужны для режима «Весь компьютер».
