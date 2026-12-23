@@ -1,61 +1,59 @@
 # 🌌 ReverieVPN
 
-\<p align="center">
-&#x20; \<strong>Your connection. Your freedom.\</strong>
-\</p>
+### Your connection. Your freedom.
 
-\<p align="center">
-&#x20; Official releases and installers for ReverieVPN.
-\</p>
+Official releases and installers for ReverieVPN.
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Reveries133/reverievpn-releases/releases/latest](https://github.com/Reveries133/reverievpn-releases/releases/latest)">
-&#x20;   \<img src="[https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-7657E8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/DOWNLOAD-LATEST%20RELEASE-7657E8?style=for-the-badge\&logo=github\&logoColor=white)" alt="Download Latest Release">
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/VERSION-1.0.4-8B5CF6?style=for-the-badge](https://img.shields.io/badge/VERSION-1.0.4-8B5CF6?style=for-the-badge)" alt="Version">
-\</p>
+[![Download](https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-7657E8?style=for-the-badge&logo=github)](https://github.com/Reveries133/reverievpn-releases/releases/latest)
+![Version](https://img.shields.io/badge/VERSION-1.0.4-8B5CF6?style=for-the-badge)
+![GitHub Releases](https://img.shields.io/github/v/release/Reveries133/reverievpn-releases?style=for-the-badge&color=7657E8)
 
 ---
 
 ## ✨ About
 
-**ReverieVPN** is a VPN application focused on providing a simple and convenient connection experience.
+**ReverieVPN** is a VPN application designed with simplicity and convenience in mind.
 
-This repository contains official releases, installers, and updates for ReverieVPN.
+This repository is the official source for ReverieVPN releases, installers, and updates.
 
 ## 🚀 Download
 
-### Latest Release — v1.0.4
+### Latest Release
 
-Get the latest version of ReverieVPN:
+**ReverieVPN v1.0.4**
 
-\<p align="center">   \<a href="[https://github.com/Reveries133/reverievpn-releases/releases/latest](https://github.com/Reveries133/reverievpn-releases/releases/latest)">     \<img src="[https://img.shields.io/badge/⬇\_Download_ReverieVPN-7657E8?style=for-the-badge](https://img.shields.io/badge/⬇_Download_ReverieVPN-7657E8?style=for-the-badge)" alt="Download ReverieVPN">   \</a> \</p>
+[⬇️ Download Latest Version](https://github.com/Reveries133/reverievpn-releases/releases/latest)
 
-All previous versions are available in the [Releases](https://github.com/Reveries133/reverievpn-releases/releases) section.
+Browse all available versions in the [Releases](https://github.com/Reveries133/reverievpn-releases/releases) section.
 
 ## 📦 Installation
 
-1. Open the Releases section.
-2. Select the latest available version.
-3. Download the installer for your platform.
+1. Visit the [Latest Release](https://github.com/Reveries133/reverievpn-releases/releases/latest).
+2. Download the appropriate installer.
+3. Launch the installer.
 4. Follow the installation instructions.
 
 ## 🔄 Updates
 
-Stay up to date with the latest improvements, new features, and bug fixes.
+New releases, improvements, and bug fixes are published regularly.
 
-All updates are published in the [Releases](https://github.com/Reveries133/reverievpn-releases/releases) section.
+Check the [Releases](https://github.com/Reveries133/reverievpn-releases/releases) page to stay up to date.
 
-## 🔗 Links
+## 📋 Version History
 
-- [Latest Release](https://github.com/Reveries133/reverievpn-releases/releases/latest)
+| Version | Status |
+|:---|:---|
+| v1.0.4 | Latest |
+| Previous versions | Available in Releases |
+
+## 🔗 Quick Links
+
+- [Download ReverieVPN](https://github.com/Reveries133/reverievpn-releases/releases/latest)
 - [All Releases](https://github.com/Reveries133/reverievpn-releases/releases)
-- [GitHub Repository](https://github.com/Reveries133/reverievpn-releases)
+- [Source Repository](https://github.com/Reveries133/reverievpn-releases)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>ReverieVPN\</strong> 🌌
-&#x20; \<br>
-&#x20; Crafted with passion by \<a href="[https://github.com/Reveries133](https://github.com/Reveries133)">Reveries133\</a>.
-\</p>
+**ReverieVPN** 🌌
+
+*Made with passion by [Reveries133](https://github.com/Reveries133).*
