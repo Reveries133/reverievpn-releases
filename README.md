@@ -1,7 +1,6 @@
 <div align="center">
 
   <!-- Drag and drop your app icon here in the GitHub editor to display a logo -->
-  <!-- <img src="assets/logo.png" alt="ReverieVPN Logo" width="100" /> -->
 
   # 🛡️ ReverieVPN
 
@@ -13,7 +12,7 @@
 
   <br />
 
-  ### [⬇️ Download Latest Release (Windows x64)](https://github.com)
+  ### [⬇️ Download Latest Release (Windows)](https://github.com)
 
 </div>
 
